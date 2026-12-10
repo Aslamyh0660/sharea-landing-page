@@ -5,8 +5,8 @@ import { Reveal } from "./Reveal"
 import { HERO, BRAND, TELEGRAM_URL } from "@/config"
 
 /**
- * The hero — the page's core message: the place you are standing in is
- * approved by Sharea. No codes, no dates, no guarantees beyond that.
+ * The hero — the page's core message: Sharea is trusted and approved by
+ * thousands of its users, regardless of where its services are accessed.
  *
  * The headline is deliberately NOT wrapped in an entrance effect so the
  * largest paint happens as soon as the preloaded font arrives.

@@ -9,8 +9,8 @@ import { CtaSection, StickyCtaBar } from "@/components/site/CtaSection"
 import { Footer } from "@/components/site/Footer"
 
 /**
- * Sharea — one universal page for every approved location.
- * A. top app bar · B. hero approval · C. services ribbon · D. services grid
+ * Sharea — one universal page for its services and overall user trust.
+ * A. top app bar · B. general trust claim · C. services ribbon · D. services grid
  * E. trust strip · F. like section (temporarily disabled) · G. CTAs + sticky bar · H. footer
  */
 export default function App() {

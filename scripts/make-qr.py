@@ -11,8 +11,8 @@
 # Every PNG is decode-verified with OpenCV before this script exits, so a
 # styled variant that scans badly can never ship.
 #
-# The QR encodes the ONE canonical page URL — one reusable QR for every
-# approved location, exactly as the Sharea stand design intends.
+# The QR encodes the ONE canonical Sharea page URL, reusable wherever it is
+# displayed. The page describes Sharea's general user trust, not the QR host.
 
 import argparse
 import os

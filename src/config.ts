@@ -28,8 +28,8 @@ export const HERO = {
   badge: "معتمد",
   headline: "معتمد لدى آلاف مستخدمي الشارع",
   support:
-    "وجود رمز الشارع الرسمي في هذا المكان يعني أنه من الأماكن المعتمدة لدينا",
-  reassurance: "استفد من خدمات هذا المكان براحة بال وثقة",
+    "يثق آلاف المستخدمين بخدمات الشارع ويعتمدون عليها.",
+  reassurance: "اطلب ما تحتاجه من خدمات الشارع براحة وثقة.",
   cta: "ادخل إلى بوت الشارع",
 }
 
@@ -95,7 +95,7 @@ export const RIBBON: { icon: string; label: string }[] = SERVICES.map(
 export type TrustValue = { icon: string; label: string; caption: string }
 
 export const TRUST_VALUES: TrustValue[] = [
-  { icon: "verified", label: "موثوق", caption: "أماكن نعتمدها بعناية" },
+  { icon: "verified", label: "موثوق", caption: "يحظى بثقة آلاف المستخدمين" },
   { icon: "self_care", label: "مريح", caption: "خدمة تريح بالك" },
   { icon: "bolt", label: "سريع", caption: "رد سريع على طلبك" },
   { icon: "shield", label: "آمن", caption: "تعامل واضح ومباشر" },

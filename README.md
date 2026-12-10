@@ -1,13 +1,14 @@
-# Sharea · شارع — Universal Verified-Location Landing Page
+# Sharea · شارع — Universal Services & Trust Landing Page
 
-A single, universal page that every printed **Sharea** verification stand
-links to. When a visitor scans the QR code on a stand at an approved hotel or
-business, this page tells them clearly:
+A single, universal page reached by **Sharea** QR codes, wherever the code is
+displayed. The page describes Sharea's general standing among its users:
 
-> **The place where you scanned this code is approved and trusted by Sharea.**
+> **Sharea is approved and trusted by thousands of its users.**
 
-One page. One QR code. No per-venue routes, records, or parameters — and no
-fabricated verification IDs, dates, or security claims.
+The QR code opens Sharea's services page; its presence does not certify the
+venue, vehicle, or other context displaying it. One page. One QR code. No
+context-specific routes, records, or parameters — and no fabricated
+verification IDs, dates, or security claims.
 
 Design: **Material 3 Expressive** via [shadcn M3E](https://shadcn-m3e.crystaworld.dev)
 (a shadcn registry over React 19 + Base UI), flat luxury navy-and-gold theme,
@@ -167,7 +168,7 @@ is configured; the page reports that state rather than inventing a count.
 - [ ] `npm run qr -- --url https://<your-domain>/` and hand the new QR to the
       print shop.
 - [ ] Point `og:image` / `twitter:image` in `index.html` at the absolute
-      `https://<your-domain>/assets/og.png`.
+      `https://<your-domain>/assets/sharea-preview-v3.png`.
 - [ ] Optional: point a custom domain in the Pages dashboard.
 
 ## Project structure

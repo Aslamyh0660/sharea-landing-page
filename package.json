@@ -3,7 +3,7 @@
   "private": true,
   "version": "1.0.0",
   "type": "module",
-  "description": "Sharea (شارع) — universal verified-location landing page. Material 3 Expressive via shadcn M3E.",
+  "description": "Sharea (شارع) — universal services and user-trust landing page. Material 3 Expressive via shadcn M3E.",
   "license": "MIT",
   "scripts": {
     "dev": "vite",
