@@ -19,10 +19,14 @@ export function LogoLockup({
   size = "md",
   layout = "row",
   className,
+  portrait = "portrait.jpg",
+  ring = true,
 }: {
   size?: Size
   layout?: "row" | "column"
   className?: string
+  portrait?: string
+  ring?: boolean
 }) {
   const s = SIZES[size]
   return (
@@ -35,7 +39,7 @@ export function LogoLockup({
     >
       <span className={cn("relative inline-grid shrink-0 place-items-center rounded-full", s.img)}>
         <img
-          src={asset("portrait.jpg")}
+          src={asset(portrait)}
           alt="شعار الشارع: الصورة الرمزية الرسمية لبوت الشارع"
           width={96}
           height={96}
@@ -44,10 +48,12 @@ export function LogoLockup({
           fetchPriority={size === "lg" ? "high" : "auto"}
         />
         {/* flat light-gold ring — no glow, no gradient */}
-        <span
-          aria-hidden="true"
-          className="pointer-events-none absolute inset-0 rounded-full border-2 border-tertiary"
-        />
+        {ring && (
+          <span
+            aria-hidden="true"
+            className="pointer-events-none absolute inset-0 rounded-full border-2 border-tertiary"
+          />
+        )}
       </span>
       <span
         className={cn(

@@ -35,7 +35,7 @@ export function TopBar() {
           href="#top"
           className="rounded-full outline-none focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-secondary"
         >
-          <LogoLockup size="sm" />
+          <LogoLockup size="sm" portrait="profile-gold.png" ring={false} />
           <span className="sr-only"> — إلى أعلى الصفحة</span>
         </a>
         <a
