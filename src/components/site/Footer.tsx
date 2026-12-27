@@ -6,7 +6,7 @@ export function Footer() {
     <footer className="border-t border-outline-variant bg-surface-container-low">
       {/* extra bottom padding on mobile so the sticky CTA bar never covers it */}
       <div className="mx-auto flex max-w-5xl flex-col items-center gap-4 px-4 pt-10 pb-28 text-center sm:px-6 md:pb-10">
-        <LogoLockup size="sm" />
+        <LogoLockup size="sm" portrait="profile-gold.png" ring={false} />
         <a
           href={TELEGRAM_URL}
           target="_blank"
